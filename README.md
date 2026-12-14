@@ -100,18 +100,22 @@ AI-powered resume screening app using the Google Gemini API for candidate evalua
 
 <br/>
 
-### 🔥 GitHub Contributions
+
+### 📊 GitHub Contributions
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=JoshwaBaskar&bg_color=0d1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true&custom_title=Joshwa%20B%27s%20GitHub%20Contribution%20Activity"
+    width="100%"
+    alt="Joshwa's GitHub Contribution Activity"
+  />
+</p>
 
 <p align="center">
   <a href="https://github.com/JoshwaBaskar">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoshwaBaskar&bg_color=0d1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true&custom_title=Joshwa%20B%27s%20Contribution%20Graph" width="100%" alt="GitHub Contribution Graph"/>
+    <img src="https://img.shields.io/badge/View%20Live%20Contributions-GitHub-B8860B?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Contributions"/>
   </a>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoshwaBaskar&theme=gotham&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
-
 <br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B8860B,50:FFD700,100:B8860B&height=120&section=footer" />
