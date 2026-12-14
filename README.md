@@ -1,3 +1,4 @@
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B8860B,50:FFD700,100:B8860B&height=220&section=header&text=Hi%20There,%20I'm%20Joshwa%20B%20👋&fontSize=42&fontColor=050816&animation=fadeIn&fontAlignY=38&desc=AIML%20Student%20%7C%20Full-Stack%20Developer%20%7C%20ML%20Enthusiast&descAlignY=58&descSize=18" />
 
 <table>
@@ -41,14 +42,18 @@ An **AIML Engineering student** who builds full-stack applications and AI-powere
 <td width="50%">
 
 **🏢 Employee Management System**
+
 Full-stack app (Spring Boot, React, MySQL) with JWT auth, role-based access control, Controller-Service-Repository REST API design, Swagger docs, and Docker + Nginx deployment.
+
 `Spring Boot` `React` `MySQL` `JWT` `Docker` `Nginx`
 
 </td>
 <td width="50%">
 
 **💼 HireSense AI**
+
 AI-powered resume screening app using the Google Gemini API for candidate evaluation, resume parsing, scoring, and ranking. Deployed on Render.
+
 `TypeScript` `React` `Node.js` `Gemini API`
 
 </td>
@@ -93,8 +98,18 @@ AI-powered resume screening app using the Google Gemini API for candidate evalua
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoshwaBaskar&layout=compact&theme=gotham&title_color=FFD700&text_color=c9c9c9&hide_border=true&cache_seconds=1800"/>
 </p>
 
+<br/>
+
+### 🔥 GitHub Contributions
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoshwaBaskar&theme=gotham&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&hide_border=true" />
+  <a href="https://github.com/JoshwaBaskar">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoshwaBaskar&bg_color=0d1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true&custom_title=Joshwa%20B%27s%20Contribution%20Graph" width="100%" alt="GitHub Contribution Graph"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JoshwaBaskar&theme=gotham&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 <br/>
