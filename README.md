@@ -100,22 +100,22 @@ AI-powered resume screening app using the Google Gemini API for candidate evalua
 
 <br/>
 
-
-### 📊 GitHub Contributions
+### 🐍 GitHub Contributions
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=JoshwaBaskar&bg_color=0d1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true&custom_title=Joshwa%20B%27s%20GitHub%20Contribution%20Activity"
+    src="https://raw.githubusercontent.com/JoshwaBaskar/JoshwaBaskar/output/github-contribution-grid-snake.svg"
     width="100%"
-    alt="Joshwa's GitHub Contribution Activity"
+    alt="Joshwa's GitHub Contribution Snake Animation"
   />
 </p>
 
 <p align="center">
   <a href="https://github.com/JoshwaBaskar">
-    <img src="https://img.shields.io/badge/View%20Live%20Contributions-GitHub-B8860B?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Contributions"/>
+    <img src="https://img.shields.io/badge/View%20All%20Contributions-B8860B?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+
 <br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B8860B,50:FFD700,100:B8860B&height=120&section=footer" />
